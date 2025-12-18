@@ -1,0 +1,10 @@
+# Ignorar arquivos de configuração com senhas
+.streamlit/secrets.toml
+
+# Ignorar arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Ignorar ambientes virtuais (se criar no futuro)
+.venv/
+venv/
