@@ -1,5 +1,8 @@
-import truststore
-truststore.inject_into_ssl()
+try:
+    import truststore
+    truststore.inject_into_ssl()
+except ImportError:
+    pass # Se não tiver a biblioteca (caso da Nuvem), segue o jogo
 
 import streamlit as st
 import pandas as pd
